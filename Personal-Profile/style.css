@@ -1,0 +1,252 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f1f3f5;
+}
+
+h1,h2,h3 {
+    color: #1f3a5f;
+}
+
+h1 {
+    margin: 0 0 6px;
+    font-size: 2rem;
+}
+
+h2 {
+    margin: 0 0 14px;
+    font-size: 1.4rem;
+}
+
+h3 {
+    margin: 12px 0 8px;
+    font-size: 1rem;
+}
+
+.container {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.left-column, .right-column {
+    flex: 1;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid #c9cdd2;
+    background-color: #f7f8fa;
+}
+
+/* Header and navigation */
+header {
+    padding: 24px 16px;
+    color: white;
+    text-align: center;
+    background-color: #1f3a5f;
+}
+
+header h1 {
+    color: white;
+}
+
+header p {
+    margin: 4px 0 12px;
+    font-size: 0.95rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+nav a {
+    padding: 6px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #2f5a8f;
+}
+
+/* Content cards */
+.card {
+    margin-top: 14px;
+    padding: 16px;
+    background-color: white;
+    border: 1px solid #d5d9de;
+    border-radius: 7px;
+}
+
+.card p {
+    margin: 10px 0;
+}
+
+.card:hover {
+    box-shadow: 0 3px 9px rgba(0, 0, 0, 0.10);
+}
+
+/* Profile image */
+#about img {
+    display: block;
+    width: 105px;
+    height: 105px;
+    margin: 8px 0 12px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Education table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 0.9rem;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #c8cdd3;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    color: white;
+    background-color: #1f3a5f;
+}
+
+/* Hobbies and goals */
+.interests-container {
+    display: flex;
+    gap: 20px;
+}
+
+.interests-container > div {
+    flex: 1;
+    min-width: 0;
+}
+
+ul, ol {
+    padding-left: 22px;
+}
+
+/* Contact form */
+form label {
+    display: block;
+    margin: 10px 0 4px;
+    font-size: 0.9rem;
+}
+
+form input:not([type="radio"]):not([type="checkbox"]),
+form textarea,
+form select {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    font: inherit;
+    border: 1px solid #bfc4ca;
+    border-radius: 4px;
+    background-color: white;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #1f3a5f;
+    outline: 2px solid rgba(47, 90, 143, 0.2);
+}
+
+fieldset {
+    margin: 12px 0;
+    padding: 8px 10px;
+    border: 1px solid #c8cdd3;
+}
+
+legend {
+    padding: 0 4px;
+    font-size: 0.9rem;
+}
+
+/* Keep radio buttons and checkboxes beside their labels */
+form fieldset input[type="radio"],
+form fieldset input[type="checkbox"] {
+    width: auto;
+    margin: 0 3px 0 0;
+    vertical-align: middle;
+}
+
+form fieldset label {
+    display: inline;
+    margin: 0 8px 0 0;
+    font-size: 0.9rem;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    margin-top: 12px;
+    padding: 8px 18px;
+    color: white;
+    background-color: #1f3a5f;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2f5a8f;
+}
+
+/* Footer */
+footer {
+    margin-top: 14px;
+    padding: 14px 10px;
+    text-align: center;
+    font-size: 0.9rem;
+    background-color: #dce4f5;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    color: #1f3a5f;
+}
+
+/* Responsive layout for phones and narrow screens */
+@media (max-width: 700px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+
+    .interests-container {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
