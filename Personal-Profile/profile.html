@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Garima Niroula - Personal Profile</title>
+  </head>
+
+  <body id="top">
+    <main class="container">
+      <div class="left-column">
+        <!-- Header -->
+        <header>
+          <h1>Garima Niroula</h1>
+
+          <p>
+            Computer Engineering student who loves building things for the web.
+          </p>
+
+          <!-- Navigation Bar -->
+          <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="card">
+          <h2>About Me</h2>
+
+          <img src="profile-picture.png" alt="Garima Niroula" />
+
+          <p>
+            I am a Computer Engineering student studying at Advanced College of
+            Engineering and Management (ACEM). I enjoy solving problems with
+            code and learning web development.
+          </p>
+
+          <p>
+            I also like watching podcasts and interviews related to the
+            development of Artificial Intelligence in the modern era.
+          </p>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="card">
+          <h2>Education</h2>
+
+          <table border="1">
+            <thead>
+              <tr>
+                <th>Level</th>
+                <th>Institution</th>
+                <th>Year</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Bachelor (Running)</td>
+                <td>Advanced College of Engineering and Management</td>
+                <td>2024 - Present</td>
+              </tr>
+
+              <tr>
+                <td>+2 Science</td>
+                <td>DSS</td>
+                <td>2022 - 2024</td>
+              </tr>
+
+              <tr>
+                <td>SEE</td>
+                <td>DSS</td>
+                <td>2022</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Interests and Goals Section -->
+        <section id="interests" class="card">
+          <h2>Interests and Goals</h2>
+
+          <div class="interests-container">
+            <!-- Hobbies -->
+            <div>
+              <h3>My Hobbies</h3>
+
+              <ul>
+                <li>Playing badminton</li>
+                <li>Exploring new technologies</li>
+                <li>Watching documentaries</li>
+                <li>Sketching</li>
+              </ul>
+            </div>
+
+            <!-- Goals -->
+            <div>
+              <h3>My Goals This Semester</h3>
+
+              <ol>
+                <li>Improve my HTML and CSS skills</li>
+                <li>Learn JavaScript fundamentals</li>
+                <li>Build a responsive website</li>
+                <li>Practice using Git and GitHub</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="right-column">
+        <!-- Contact Section -->
+        <section id="contact" class="card">
+          <h2>Contact Me</h2>
+
+          <form method="post">
+            <!-- Full Name -->
+            <label for="name">Full name:</label>
+
+            <input type="text" id="name" name="name" required />
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+
+            <input type="email" id="email" name="email" required />
+
+            <!-- Phone -->
+            <label for="phone">Phone (10 digits):</label>
+
+            <input type="tel" id="phone" name="phone" />
+
+            <!-- Gender -->
+            <fieldset>
+              <legend>Gender</legend>
+
+              <input type="radio" id="male" name="gender" value="Male" />
+              <label for="male">Male</label>
+
+              <input type="radio" id="female" name="gender" value="Female" />
+              <label for="female">Female</label>
+
+              <input type="radio" id="other" name="gender" value="Other" />
+              <label for="other">Other</label>
+            </fieldset>
+
+            <!-- Program -->
+            <label for="program">Program:</label>
+
+            <select id="program" name="program">
+              <option value="">-- Select --</option>
+
+              <option value="Computer Engineering">Computer Engineering</option>
+
+              <option value="Civil Engineering">Civil Engineering</option>
+
+              <option value="Electrical Engineering">
+                Electrical Engineering
+              </option>
+            </select>
+
+            <!-- Interests -->
+            <fieldset>
+              <legend>Interests</legend>
+
+              <input
+                type="checkbox"
+                id="web"
+                name="interest"
+                value="Web Development"
+              />
+              <label for="web">Web development</label>
+
+              <input type="checkbox" id="ai" name="interest" value="AI" />
+              <label for="ai">AI</label>
+
+              <input
+                type="checkbox"
+                id="networks"
+                name="interest"
+                value="Networks"
+              />
+              <label for="networks">Networks</label>
+            </fieldset>
+
+            <!-- Message -->
+            <label for="message">Message:</label>
+
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <!-- Submit Button -->
+            <button type="submit">Send</button>
+          </form>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+          <p>
+            &copy; 2026 Garima Niroula |
+            <a href="#top">Back to top</a>
+          </p>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
