@@ -113,7 +113,7 @@ body{
 }
 
 
-/* for a responsive layout using  */
+/* for a responsive layout using media */
 @media (max-width: 768px) {
   .card-container {
     display: grid;
